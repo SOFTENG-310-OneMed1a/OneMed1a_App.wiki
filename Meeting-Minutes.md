@@ -12,7 +12,7 @@
 - Everyone : Check proposal with lecturer
 ---
 
-## 30 July 2025
+## 4 August 2025
 **Attendees:** Dave, Joe, Harry, Jake, Arnav, Leo
 **Topics:**
 - Discuss modules and their implementation
@@ -30,4 +30,40 @@
 - Harry : Create Contributor Guidelines
 - Jake : Create Code of Conduct
 - Leo : Create README
+---
+
+## 9 August 2025
+**Attendees:** Dave, Joe, Harry, Jake, Arnav, Leo
+**Topics:**
+- Allocate technical tasks
+- Discuss design for backend 
+- Figma Design
+
+**Action Items:**
+- Setup repo
+- Finish base documentation
+- Finalise and finish figma
+---
+
+## 16 August 2025
+**Attendees:** Dave, Joe, Harry, Jake, Arnav, Leo
+**Topics:**
+- Update progress 
+- Solve any bugs
+- Delegate further tasks
+
+**Action Items:**
+- Finish Backend APIs
+- Finish frontend pages
+---
+
+## 22 August 2025
+**Attendees:** Dave, Joe, Harry, Jake, Arnav, Leo
+**Topics:**
+- Update progress 
+- Clean up code and refactor pages
+
+**Action Items:**
+- Connect frontend to backend
+- Clean up design and update documentation
 ---
