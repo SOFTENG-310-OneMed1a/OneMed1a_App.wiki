@@ -1,5 +1,4 @@
 NOTE: 500 Words Max
 
-- Refactored backend repository structure to be easier to navigate.
-<img width="323" height="325" alt="image" src="https://github.com/user-attachments/assets/36038134-8aec-48ab-b2a3-bb133c4c83a9" />
-<img width="323" height="325" alt="image" src="https://github.com/user-attachments/assets/a4b8f2fb-4f5c-4ae7-a2fc-be92ee63c4b4" />
+Restructure backend repository [#97](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/97)
+The previous folder structure was fragmented, with DTOs and responses scattered across multiple nested packages, making it harder to find related classes and deviating from standard Java backend conventions. By consolidating code into clear, conventional layers (controller, dto, service, repository, etc.) and grouping DTOs by domain, the project is now more consistent, scalable, and easier to extend. This makes the codebase much easier for new and future developers to navigate, reducing onboarding time and ensuring that changes such as adding new APIs or expanding functionality can be done in a structured, predictable way.
