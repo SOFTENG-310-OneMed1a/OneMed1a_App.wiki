@@ -5,7 +5,7 @@
 | Name               | GitHub Username |
 |-------------------|----------------|
 | Oorja Gandhi       | [@oorjagandhi](https://github.com/oorjagandhi) |
-| Kimberly Zhu       | [@kimkimz](https://github.com/kimkimz) |
+| Kimberley Zhu       | [@kimkimz](https://github.com/kimkimz) |
 | Connie Ding        | [@connieding](https://github.com/connieding) |
 | Shihoo Park        | [@shewho1119](https://github.com/shewho1119) |
 | Richman Tan        | [@Richman-Tan](https://github.com/Richman-Tan) |
@@ -18,7 +18,7 @@
 ### Oorja Gandhi
 * TBD
 
-### Kimberly Zhu
+### Kimberley Zhu
 * TBD
 
 ### Connie Ding
