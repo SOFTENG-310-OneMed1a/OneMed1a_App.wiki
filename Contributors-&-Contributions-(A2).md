@@ -21,6 +21,7 @@
 ### Kimberley Zhu
 _Technical Contributions_
 - Restructure and re-organise backend repository (Issue [#97](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/97))
+- Refactor + improve navigation bar (Issue [#77](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/77))
 
 _Non-Technical Contributions_
 - Re-Design UI/UX (Issue [#101](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/101))
