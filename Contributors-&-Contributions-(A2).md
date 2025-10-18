@@ -29,6 +29,7 @@ _Technical Contributions_
 
 _Non-Technical Contributions_
 - Re-Design UI/UX and made new logo (Issue [#101](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/101))
+- Improve and modify README.md and CONTRIBUTING.md (Issue [#69](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/69), [#115](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/115))
 
 ### Connie Ding
 * TBD
