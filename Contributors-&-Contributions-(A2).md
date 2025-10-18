@@ -16,7 +16,11 @@
 ## Contributions
 
 ### Oorja Gandhi
-* TBD
+_Technical Contributions_
+- Cleaned up repo to prepare for A2 (remove IDE generated files, add env handling, secure API keys) (Issue [#86](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/86))
+
+_Non-Technical Contributions_
+- Add a PR template (Issue [#88](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/88)
 
 ### Kimberley Zhu
 _Technical Contributions_
