@@ -1,4 +1,4 @@
-#A2 Mistakes 
+# A2 Mistakes 
 
 ### **Refactoring Challenges and Lack of Team Handover**
 At the start of Assignment 2, we encountered significant setup challenges due to limited communication with the previous team, lack of documentation, few code comments, and vague contribution instructions. As a result, we spent a considerable amount of time simply getting the codebase to a working state.
