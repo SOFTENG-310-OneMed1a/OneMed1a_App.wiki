@@ -47,7 +47,7 @@ _Technical Contributions_
 - Next.js dynamic route error: params should be awaited before using its properties (Issue [#103](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/103))
 - Fix Failing Tests from A1 (Issue [#100](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/100))
 - Implement loading spinners (Issue [#124](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/124))
-- Add Javadoc and inline comments to backend/frontend/tests (Issue [#130](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/130)
+- Add Javadoc and inline comments to backend/frontend/tests (Issue [#130](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/130))
 
 ### Richman Tan
 * TBD
