@@ -4,7 +4,9 @@ This page outlines a focused refactor of the OneMed1a codebase, aimed at improvi
 ## What was changed:
 
 ### 1. Restructure backend repository [#97](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/97)
-The original backend repository structure was fragmented, with DTOs and response classes spread across deeply nested packages. This made locating related files difficult and deviated from standard Java backend conventions. To improve maintainability, we reorganised the repository into clear, conventional layers (controller, dto, service, repository, etc.) and grouped DTOs by domain. This structure now reflects common Spring Boot best practices and provides a logical, predictable layout for future contributors.
+The original backend repository structure was fragmented, with DTOs and response classes spread across deeply nested packages. This made locating related files difficult and deviated from standard Java backend conventions. To improve maintainability, we reorganised the repository into clear, conventional layers (controller, dto, service, repository, etc.) and grouped DTOs by domain. This structure now reflects common Spring Boot best practices and provides a logical, predictable layout for future contributors. 
+
+Our team benefited from this change during development as backend classes such as controllers became easy to locate, and navigating the repository required opening fewer nested folders and thus reduced visual clutter.
 
 **Previous Structure (Simplified):**
 ```
@@ -53,7 +55,7 @@ File names were refactored to more clearly convey their purpose. For example, `C
 ### 4. Breaking down large files into smaller ones:
 During the refactor, we observed that many component files were excessively large, often containing multiple components or functions. For example, `MediaGrid.js` previously included a nested `Card` component. To improve modularity, reusability, and reduce tight coupling, the `Card` component was moved into its own `Card.js` file. This separation makes the code easier to maintain and simplifies debugging, as issues can now be traced to a specific, focused component.
 
-### 5. Refactor and Redesign UI Components 
+### 5. Refactor UI Components 
 - The navigation bar was refactored (Issue [#77](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/77)), hides unnecessary elements on auth pages, modernises the UI, and improves maintainability by making the navigation bar more intuitive and easier to work with for future development.
 
 ### How Software Maintainability has been improved
