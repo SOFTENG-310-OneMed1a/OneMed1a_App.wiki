@@ -33,7 +33,9 @@ _Non-Technical Contributions_
 - Improve and modify README.md and CONTRIBUTING.md (Issue [#69](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/69), [#96](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/96))
 
 ### Connie Ding
-* TBD
+_Technical Contributions_
+* Fix navbar overflow with collapsible navbar with route change auto-close (Issue [#107](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/107))
+* Implements secure JWT auth by issuing an `access_token` as a HttpOnly cookie and validating it for each request (Issue [#44](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/44))
 
 ### Shihoo Park
 _Technical Contributions_
