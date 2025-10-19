@@ -52,4 +52,8 @@ _Technical Contributions_
 * TBD
 
 ### JooHyun (Chris) Kang
-* TBD
+_Technical Contributions_
+- Fix the search logic to show no duplicate media suggestions (Issue [#104](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/104))
+- Wire Star Component (media rating) to Backend & Persist User Rating (Issue [#40] (https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/40))
+- Set up Sonar for Code Analysis (Issue [#128](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/128))
+- Set up Snyk for Vulnerability Analysis (Issue [#131](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/131))
