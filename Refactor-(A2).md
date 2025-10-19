@@ -1,10 +1,13 @@
 # Focused Refactor: Improving Maintainability in OneMed1a (vX.X.X)
-This page outlines a focused refactor of the OneMed1a codebase, aimed at improving maintainability, scalability, and onboarding efficiency. We  focused on refactoring the backend part of the codebase, with two focus areas:
+This page documents a focused refactor of the OneMed1a backend aimed at improving maintainability, scalability, and onboarding efficiency.
+The main focus was restructuring the backend repository to create a clearer, more standardised architecture.
 
+## 1. Restructure backend repository 
+Issue [#97](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/97)
 
-## 1. Restructure backend repository [#97](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/97)
 ### Problem
-The original backend structure was fragmented and inconsistent, with related classes (DTOs, responses, and controllers) scattered across different nested packages. This caused confusion for new contributors, reduced code discoverability, and deviated from standard Java backend conventions.
+The original backend was fragmented, with related classes such as DTOs, responses, and controllers spread across nested folders. This made it difficult to locate files, trace dependencies, and maintain consistency across the codebase. The structure also deviated from typical Spring Boot conventions, making onboarding harder for new contributors.
+
 
 ### Changes
 The repository was reorganised to follow a conventional layered architecture:
@@ -49,7 +52,7 @@ backend
 
 ```
 ### Outcome
-Developers will benefit from this change during development as backend classes such as controllers became easy to locate, and navigating the repository required opening fewer nested folders and thus reduced visual clutter. 
+The new structure makes the codebase easier to navigate and reason about. Controllers, DTOs, and services now live in predictable places, improving discoverability and reducing time spent searching for related classes. The flatter hierarchy also removes unnecessary folder depth and visual clutter.
 
 ### Example of Easier Code Changes
 Previously, adding a new media type (e.g., Podcasts) required creating folders in multiple unrelated locations. Now, a developer can simply:
@@ -60,33 +63,14 @@ Previously, adding a new media type (e.g., Podcasts) required creating folders i
 This reduces the number of edits across the codebase and ensures a consistent design pattern for future extensions.
 
 ### Reflected Benefits in A2
-During A2, the refactor allowed new feature teams to integrate their endpoints without having to create files across different folders. For instance, when adding the User Review endpoints, the team reused existing DTO and mapper patterns without having to restructure directories or duplicate logic. Pull requests became smaller and easier to review, directly improving collaboration efficiency.
+Since this refactor was completed early in A2, the rest of the team could onboard quickly to the updated repository. The consistent structure made it clear where to add new functionality, and developers could work in parallel without conflicts.
+When the User Review feature was added, the team reused the existing DTO and mapper layout, avoiding duplication and unnecessary reorganisation. Pull requests were smaller, reviews were faster, and integration across features was smoother.
 
-## 2. Securing Configuration Files
-### Problem
-Sensitive API credentials were previously committed to version control through application.properties. This posed a significant security risk and complicated environment setup when multiple developers worked locally.
+### Overall Impact
+The restructure has made the backend cleaner, more modular, and easier to maintain:
+- Modularity: Each package has a clear purpose and scope.
+- Consistency: Predictable naming and folder layout improve navigation.
+- Scalability: New features can be added without altering unrelated parts.
+- Onboarding: Developers can understand and extend the system faster.
 
-### Change
-We:
-- Removed the real application.properties from version control.
-- Added .gitignore rules to prevent future tracking of secrets.
-- Created a application.properties.example template containing placeholder keys and documentation for each configuration value.
-- Developers now copy the example and fill in their own credentials, ensuring each local environment is properly configured without leaking secrets.
-
-### Outcome
-This change enforces secure configuration management while improving onboarding clarity. New developers can instantly see which environment variables are required and where to place them.
-
-### Example of Easier Code Changes
-Future integrations with external APIs can be safely added by simply adding a placeholder entries in the example file. The allows for the setup to be easily reproducible across all environments without exposing sensitive information in Git.
-
-### Reflected Benefits in A2
-When setting up backend-frontend integration for the Review Feature, developers could easily align their local configurations using the example file. This avoided configuration drift and reduced setup time during group testing.
-
-## 3. Overall Impact on Maintainability
-Together, these refactors have made the codebase cleaner, more consistent, and easier to work with.
-1. Modularity: Each package now has a clear purpose, which makes it easier to understand and modify individual parts without affecting others.
-2. Consistency: The new naming and folder structure follow a predictable pattern, so developers can quickly find what they need.
-3. Security: Sensitive information is now stored safely using example configuration files instead of being committed to the repository.
-4. Onboarding: New contributors can set up their environment and start contributing with minimal help from others.
-
-These improvements were noticeable during later stages of A2. Code reviews and merges became smoother and debugging was more straightforward
+This refactor established a solid foundation for later development in A2 and will continue to support maintainable growth in future iterations.
