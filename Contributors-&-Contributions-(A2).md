@@ -39,6 +39,9 @@ _Technical Contributions_
 - Fix navbar overflow with collapsible navbar with route change auto-close (Issue [#107](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/107))
 - Fix profile page name display (Issue [#122](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/122))
 
+_Non-Technical Contributions_
+- Documented A2 mistakes and improvements in the wiki.
+
 ### Shihoo Park
 _Technical Contributions_
 - Next.js dynamic route error: params should be awaited before using its properties (Issue [#103](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/103))
