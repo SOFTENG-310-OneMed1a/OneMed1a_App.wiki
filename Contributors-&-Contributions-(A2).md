@@ -35,7 +35,9 @@ _Non-Technical Contributions_
 * TBD
 
 ### Shihoo Park
-* TBD
+_Technical Contributions_
+- Next.js dynamic route error: params should be awaited before using its properties (Issue [#103](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/103))
+- Fix Failing Tests from A1 (Issue [#100](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/100))
 
 ### Richman Tan
 * TBD
