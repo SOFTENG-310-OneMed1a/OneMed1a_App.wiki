@@ -21,7 +21,7 @@ _Technical Contributions_
 - Implemented the review functionality (Issue [#41](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/41))
 
 _Non-Technical Contributions_
-- Add a PR template (Issue [#88](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/88)
+- Add a PR template (Issue [#88](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/88))
 - Focused refactor wiki page
 
 ### Kimberley Zhu
