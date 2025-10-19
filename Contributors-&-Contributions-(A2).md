@@ -40,7 +40,7 @@ _Technical Contributions_
 - Fix profile page name display (Issue [#122](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/122))
 
 _Non-Technical Contributions_
-- Documented A2 mistakes and improvements in the wiki.
+- Documented A2 mistakes and actions taken in the wiki.
 
 ### Shihoo Park
 _Technical Contributions_
