@@ -16,6 +16,6 @@ Due to the complexity of the inherited codebase and the number of bugs we encoun
 In hindsight, we underestimated the effort required to clean up and stabilize the project before building on top of it.
 
 Actions taken:
-- [x] Prioritized bug fixing over feature expansion to ensure a stable MVP.
+- [x] Prioritized bug fixing over feature expansion.
 - [x] Logged unresolved issues for future contributors.
 - [x] Discussed the importance of technical debt awareness and early planning in team retrospectives.
