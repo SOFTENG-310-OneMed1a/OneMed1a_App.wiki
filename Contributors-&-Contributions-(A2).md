@@ -23,6 +23,8 @@ _Technical Contributions_
 _Non-Technical Contributions_
 - Add a PR template (Issue [#88](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/88))
 - Refactor wiki documentation
+- Endpoint / API wiki documentation Issue [#142](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/142)
+- Synk vulnerability documentation Issue [#140](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/140)
 
 ### Kimberley Zhu
 _Technical Contributions_
