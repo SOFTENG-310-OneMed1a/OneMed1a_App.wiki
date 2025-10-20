@@ -22,7 +22,7 @@ _Technical Contributions_
 
 _Non-Technical Contributions_
 - Add a PR template (Issue [#88](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/88))
-- Focused refactor wiki page
+- Refactor wiki documentation
 
 ### Kimberley Zhu
 _Technical Contributions_
