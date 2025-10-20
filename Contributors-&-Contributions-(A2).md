@@ -52,7 +52,16 @@ _Technical Contributions_
 - Add Javadoc and inline comments to backend/frontend/tests (Issue [#130](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/130))
 
 ### Richman Tan
-* TBD
+Technical Contributions
+- Implemented full user profile system including /profile page layout, dynamic data fetching, and integration with backend /api/v1/getprofile endpoint (Issue [#120](https://github.com/SOFTENG-310-OneMed1a_App/issues/120)
+)
+- Built and integrated logout functionality using a Next.js logout server action that securely clears cookies and redirects to /login (Issue [#121](https://github.com/SOFTENG-310-OneMed1a_App/issues/121)
+)
+- Developed “Edit Profile” / /settings page, enabling authenticated users to:
+- Update personal details (full name, first/last name, avatar URL)
+- Modify preferences (theme, language, region)
+- Save updates via updateProfile server action with cookie-based authentication
+- Refactored components and helper utilities (e.g., fetchJSON, classNames, and formatting helpers) for reusability across pages
 
 ### JooHyun (Chris) Kang
 _Technical Contributions_
