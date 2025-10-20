@@ -2,7 +2,7 @@
 This page documents a focused refactor of the OneMed1a backend aimed at improving maintainability, scalability, and onboarding efficiency.
 The main focus was restructuring the backend repository to create a clearer, more standardised architecture.
 
-## 1. Restructure backend repository 
+## Restructure backend repository 
 Issue [#97](https://github.com/SOFTENG-310-OneMed1a/OneMed1a_App/issues/97)
 
 ### Problem
