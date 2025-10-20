@@ -53,9 +53,10 @@ _Technical Contributions_
 
 ### Richman Tan
 Technical Contributions
-- Implemented full user profile system including /profile page layout, dynamic data fetching, and integration with backend /api/v1/getprofile endpoint
-- Built and integrated logout functionality using a Next.js logout server action that securely clears cookies and redirects to /login 
-
+- Implemented full user profile system including /profile page layout, dynamic data fetching, and integration with backend /api/v1/getprofile endpoint (Issue [#48](https://github.com/SOFTENG-310-OneMed1a_App/issues/48)
+)
+- Built and integrated logout functionality using a Next.js logout server action that securely clears cookies and redirects to /login (Issue [#139](https://github.com/SOFTENG-310-OneMed1a_App/issues/139)
+)
 - Developed “Edit Profile” / /settings page, enabling authenticated users to:
 - Update personal details (full name, first/last name, avatar URL)
 - Modify preferences (theme, language, region)
