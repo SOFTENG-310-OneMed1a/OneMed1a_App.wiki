@@ -1,4 +1,4 @@
-# Focused Refactor: Improving Maintainability in OneMed1a (vX.X.X)
+# Focused Refactor: Improving Maintainability in OneMed1a (v1.0.0)
 This page documents a focused refactor of the OneMed1a backend aimed at improving maintainability, scalability, and onboarding efficiency.
 The main focus was restructuring the backend repository to create a clearer, more standardised architecture.
 
